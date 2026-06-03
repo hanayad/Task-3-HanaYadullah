@@ -1,0 +1,6 @@
+Task 3 - SQL Analysis Report
+==================================================
+
+Most ordered product: Printer (181 orders)
+Top revenue referral source: Instagram (revenue = 275285.45)
+Total orders: 1200, total revenue: 1264761.96, avg order value: 1053.97
